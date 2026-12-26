@@ -1,1 +1,7 @@
-body{font:18px Arial;margin:0}header,main{padding:24px 48px}button{font-size:18px;padding:12px 24px}
+body{font:18px Arial;margin:0;background:#0f1830;color:#f0f4ff}
+header,main{padding:24px 48px}
+header{background:#2c55c4;font-weight:bold;font-size:26px}
+header a{color:#fff;font-size:18px;margin-left:24px}
+button{font-size:20px;padding:14px 32px;background:#d6ea3c;border:0;border-radius:8px}
+img{display:block;margin:24px 0}
+.small{color:#2b3557}

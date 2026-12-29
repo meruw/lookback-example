@@ -5,15 +5,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  pages: write
+  id-token: write
 jobs:
   history:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.lookback.outputs.url }}
     steps:
       - id: lookback
         uses: meruw/lookback@v0
-        with:
-          publish: false
-      - uses: actions/upload-artifact@v4
-        with:
-          name: history
-          path: ${{ steps.lookback.outputs.folder }}
